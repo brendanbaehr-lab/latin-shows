@@ -1,6 +1,6 @@
 {
  "title": "THE·TEAM Latin roster and pursuits: shows in New York, Los Angeles and Miami",
- "updated": "2026-11-27T13:47:48Z",
+ "updated": "2026-11-28T13:32:30Z",
  "about": "Roster artists are signed to THE·TEAM. Pursuits are artists THE·TEAM is pursuing and does NOT represent; always label them as pursuits, never as clients. Dates come from the Ticketmaster Discovery API (every date per artist) and, for NYC and LA, THE·TEAM's client sheet. Shows sold only through AXS, DICE, Eventbrite or a venue's own site may be missing. 'new' means first seen in the last 7 days; firstSeen 'baseline' means it was already on sale when tracking began.",
  "page": "https://brendanbaehr-lab.github.io/latin-shows/latin/",
  "cities": {
@@ -56,35 +56,6 @@
   "Pedro Mizutani"
  ],
  "shows": [
-  {
-   "artist": "El Gran Combo",
-   "group": "roster",
-   "city": "Miami",
-   "date": "2026-11-27",
-   "time": "20:00",
-   "venue": "Watsco Center at the University of Miami",
-   "venueCity": "Coral Gables, FL",
-   "tickets": "https://www.ticketmaster.com/el-gran-combo-coral-gables-florida-11-27-2026/event/0D0064FE04A2C17A",
-   "onsale": "2026-08-05T14:00:00Z",
-   "new": false,
-   "firstSeen": "baseline",
-   "source": "Ticketmaster"
-  },
-  {
-   "artist": "Anuel AA",
-   "group": "roster",
-   "city": "Miami",
-   "date": "2026-11-27",
-   "time": "23:30",
-   "venue": "LIV Nightclub Miami",
-   "venueCity": "Miami Beach, FL",
-   "event": "Anuel",
-   "tickets": "https://www.ticketweb.com/event/anuel-liv-nightclub-miami-tickets/15074323",
-   "onsale": "2026-11-27T13:33:00Z",
-   "new": true,
-   "firstSeen": "2026-11-27T13:47:48Z",
-   "source": "Ticketmaster"
-  },
   {
    "artist": "Elvis Crespo",
    "group": "roster",
@@ -377,12 +348,6 @@
     "2027-03-13 Ciudad de México, CDMX",
     "2027-03-26 Monterrey, NL",
     "2027-04-27 San Diego, CA"
-   ]
-  },
-  "Røz": {
-   "count": 1,
-   "next": [
-    "2026-11-27 México, CDMX"
    ]
   },
   "Snow Tha Product": {
