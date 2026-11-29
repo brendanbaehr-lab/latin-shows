@@ -1,6 +1,6 @@
 {
  "title": "THE·TEAM Latin roster and pursuits: shows in New York, Los Angeles and Miami",
- "updated": "2026-11-28T13:32:30Z",
+ "updated": "2026-11-29T13:34:10Z",
  "about": "Roster artists are signed to THE·TEAM. Pursuits are artists THE·TEAM is pursuing and does NOT represent; always label them as pursuits, never as clients. Dates come from the Ticketmaster Discovery API (every date per artist) and, for NYC and LA, THE·TEAM's client sheet. Shows sold only through AXS, DICE, Eventbrite or a venue's own site may be missing. 'new' means first seen in the last 7 days; firstSeen 'baseline' means it was already on sale when tracking began.",
  "page": "https://brendanbaehr-lab.github.io/latin-shows/latin/",
  "cities": {
@@ -258,9 +258,8 @@
  ],
  "elsewhere": {
   "Anuel AA": {
-   "count": 3,
+   "count": 2,
    "next": [
-    "2026-11-28 México, CDMX",
     "2027-04-08 Monterrey, NL",
     "2027-04-15 Zapopan, JAL"
    ]
@@ -293,18 +292,6 @@
     "2027-05-22 Houston, TX"
    ]
   },
-  "El Bogueto": {
-   "count": 1,
-   "next": [
-    "2026-11-28 México, CDMX"
-   ]
-  },
-  "El Gran Combo": {
-   "count": 1,
-   "next": [
-    "2026-11-28 Tampa, FL"
-   ]
-  },
   "Francisca Valenzuela": {
    "count": 2,
    "next": [
@@ -327,11 +314,11 @@
    ]
   },
   "Kali Uchis": {
-   "count": 4,
+   "count": 3,
    "next": [
-    "2026-11-28 México, CDMX",
     "2026-11-29 México, CDMX",
-    "2026-12-02 Zapopan, JAL"
+    "2026-12-02 Zapopan, JAL",
+    "2026-12-31 San Francisco, CA"
    ]
   },
   "NSQK": {
@@ -363,9 +350,8 @@
    ]
   },
   "Yandel": {
-   "count": 2,
+   "count": 1,
    "next": [
-    "2026-11-28 México, CDMX",
     "2026-11-29 México, CDMX"
    ]
   }
