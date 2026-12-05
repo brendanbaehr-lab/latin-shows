@@ -1,6 +1,6 @@
 {
  "title": "THE·TEAM Latin roster and pursuits: shows in New York, Los Angeles and Miami",
- "updated": "2026-12-04T13:48:01Z",
+ "updated": "2026-12-05T13:39:19Z",
  "about": "Roster artists are signed to THE·TEAM. Pursuits are artists THE·TEAM is pursuing and does NOT represent; always label them as pursuits, never as clients. Dates come from the Ticketmaster Discovery API (every date per artist) and, for NYC and LA, THE·TEAM's client sheet. Shows sold only through AXS, DICE, Eventbrite or a venue's own site may be missing. 'new' means first seen in the last 7 days; firstSeen 'baseline' means it was already on sale when tracking began.",
  "page": "https://brendanbaehr-lab.github.io/latin-shows/latin/",
  "cities": {
@@ -92,7 +92,6 @@
     "Dei V",
     "Zion",
     "De La Ghetto",
-    "Sech",
     "Clarent",
     "Ken-Y",
     "Darell",
@@ -265,9 +264,8 @@
    ]
   },
   "BOLO": {
-   "count": 2,
+   "count": 1,
    "next": [
-    "2026-12-04 Seattle, WA",
     "2026-12-11 Chicago, IL"
    ]
   },
@@ -339,6 +337,12 @@
     "2027-03-13 Ciudad de México, CDMX",
     "2027-03-26 Monterrey, NL",
     "2027-04-27 San Diego, CA"
+   ]
+  },
+  "Røz": {
+   "count": 1,
+   "next": [
+    "2027-03-26 Ciudad de México, CDMX"
    ]
   },
   "Snow Tha Product": {
