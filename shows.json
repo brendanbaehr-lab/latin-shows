@@ -1,31 +1,7 @@
 {
-"updated": "2026-12-11T14:11:09Z",
+"updated": "2026-12-12T13:52:25Z",
 "source": "Ticketmaster Discovery API, genre Latin",
 "shows": [
-{
-"id": "vv17FZ_KGknVy1EE",
-"date": "2026-12-11",
-"time": "20:00",
-"event": "Amor 93.1 & La Musica Presentan Amor En Vivo",
-"headliner": "Dalvin La Melodia",
-"support": [
-"Luis Fonsi",
-"Elvis Crespo",
-"Natalia Jimenez",
-"Olga Tañón"
-],
-"venue": "Prudential Center",
-"venueCity": "Newark, NJ",
-"city": "ny",
-"subgenre": "Latin",
-"tickets": "https://www.ticketmaster.com/amor-931-la-musica-presentan-amor-newark-new-jersey-12-11-2026/event/0200653AB4E4A9E7",
-"onsale": "2026-10-02T14:00:00Z",
-"presale": "2026-10-01T14:00:00Z",
-"price": null,
-"status": null,
-"firstSeen": "baseline",
-"note": ""
-},
 {
 "id": "vv17FZ_KGknRtyU5",
 "date": "2026-12-12",
