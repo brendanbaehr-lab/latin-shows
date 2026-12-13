@@ -1,35 +1,7 @@
 {
-"updated": "2026-12-12T13:52:25Z",
+"updated": "2026-12-13T13:56:14Z",
 "source": "Ticketmaster Discovery API, genre Latin",
 "shows": [
-{
-"id": "vv17FZ_KGknRtyU5",
-"date": "2026-12-12",
-"time": "20:00",
-"event": "Mega 97.9 & La Musica Presentan MegaBash by Alex Sensation",
-"headliner": "Kapo",
-"support": [
-"Dei V",
-"Zion",
-"De La Ghetto",
-"Clarent",
-"Ken-Y",
-"Darell",
-"Jey One",
-"Secreto"
-],
-"venue": "Prudential Center",
-"venueCity": "Newark, NJ",
-"city": "ny",
-"subgenre": "Latin",
-"tickets": "https://www.ticketmaster.com/mega-979-la-musica-presentan-megabash-newark-new-jersey-12-12-2026/event/0200653AAFA79D8B",
-"onsale": "2026-10-02T14:00:00Z",
-"presale": "2026-10-01T14:00:00Z",
-"price": null,
-"status": null,
-"firstSeen": "baseline",
-"note": ""
-},
 {
 "id": "Z7r9jZ1AAv3vP",
 "date": "2026-12-18",
