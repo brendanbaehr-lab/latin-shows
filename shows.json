@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-17T13:31:35Z",
+"updated": "2026-12-18T13:26:45Z",
 "source": "Ticketmaster Discovery API, genre Latin",
 "shows": [
 {
@@ -108,7 +108,7 @@
 "venueCity": "Miami, FL",
 "city": "mia",
 "subgenre": null,
-"tickets": "https://www.ticketmaster.com/jesse-joy-miami-florida-05-14-2027/event/0D00655FDF38A0A0",
+"tickets": "https://www.ticketmaster.com/joy-miami-florida-05-14-2027/event/0D00655FDF38A0A0",
 "onsale": "2026-11-05T15:00:00Z",
 "presale": null,
 "price": null,
@@ -167,11 +167,11 @@
 "subgenre": null,
 "tickets": "https://www.ticketmaster.com/jesse-joy-el-amor-de-mexico-new-york-new-york-05-30-2027/event/00006563DE08CD7C",
 "onsale": "2026-11-05T15:00:00Z",
-"presale": null,
+"presale": "2026-12-24T15:00:00Z",
 "price": null,
 "status": null,
 "firstSeen": "baseline",
-"note": ""
+"note": "Presale Thu Dec 24"
 },
 {
 "id": "00006563E0BFD12F",
@@ -186,11 +186,11 @@
 "subgenre": null,
 "tickets": "https://www.ticketmaster.com/jesse-joy-el-amor-de-mexico-elizabeth-new-jersey-06-04-2027/event/00006563E0BFD12F",
 "onsale": "2026-11-05T15:00:00Z",
-"presale": null,
+"presale": "2026-12-24T15:00:00Z",
 "price": null,
 "status": null,
 "firstSeen": "baseline",
-"note": ""
+"note": "Presale Thu Dec 24"
 }
 ]
 }

@@ -1,6 +1,6 @@
 {
  "title": "THE·TEAM Latin roster and pursuits: shows in New York, Los Angeles and Miami",
- "updated": "2026-12-17T13:30:45Z",
+ "updated": "2026-12-18T13:25:56Z",
  "about": "Roster artists are signed to THE·TEAM. Pursuits are artists THE·TEAM is pursuing and does NOT represent; always label them as pursuits, never as clients. Dates come from the Ticketmaster Discovery API (every date per artist) and, for NYC and LA, THE·TEAM's client sheet. Shows sold only through AXS, DICE, Eventbrite or a venue's own site may be missing. 'new' means first seen in the last 7 days; firstSeen 'baseline' means it was already on sale when tracking began.",
  "page": "https://brendanbaehr-lab.github.io/latin-shows/latin/",
  "cities": {
@@ -138,7 +138,8 @@
    "time": "20:00",
    "venue": "James L Knight Center",
    "venueCity": "Miami, FL",
-   "tickets": "https://www.ticketmaster.com/jesse-joy-miami-florida-05-14-2027/event/0D00655FDF38A0A0",
+   "event": "&Joy",
+   "tickets": "https://www.ticketmaster.com/joy-miami-florida-05-14-2027/event/0D00655FDF38A0A0",
    "onsale": "2026-11-05T15:00:00Z",
    "new": false,
    "firstSeen": "baseline",
@@ -184,6 +185,7 @@
    "venueCity": "New York, NY",
    "event": "Jesse & Joy \"El Amor de Mexico\" Tour",
    "tickets": "https://www.ticketmaster.com/jesse-joy-el-amor-de-mexico-new-york-new-york-05-30-2027/event/00006563DE08CD7C",
+   "presale": "2026-12-24T15:00:00Z",
    "onsale": "2026-11-05T15:00:00Z",
    "new": false,
    "firstSeen": "baseline",
@@ -199,6 +201,7 @@
    "venueCity": "Elizabeth, NJ",
    "event": "Jesse & Joy \"El Amor de Mexico\" Tour",
    "tickets": "https://www.ticketmaster.com/jesse-joy-el-amor-de-mexico-elizabeth-new-jersey-06-04-2027/event/00006563E0BFD12F",
+   "presale": "2026-12-24T15:00:00Z",
    "onsale": "2026-11-05T15:00:00Z",
    "new": false,
    "firstSeen": "baseline",
