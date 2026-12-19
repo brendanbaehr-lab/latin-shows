@@ -1,26 +1,7 @@
 {
-"updated": "2026-12-18T13:26:45Z",
+"updated": "2026-12-19T13:16:18Z",
 "source": "Ticketmaster Discovery API, genre Latin",
 "shows": [
-{
-"id": "Z7r9jZ1AAv3vP",
-"date": "2026-12-18",
-"time": "21:00",
-"event": "BOLO",
-"headliner": "BOLO",
-"support": [],
-"venue": "The Fox Theater-Pomona",
-"venueCity": "Pomona, CA",
-"city": "la",
-"subgenre": null,
-"tickets": "https://www.ticketmaster.com/event/Z7r9jZ1AAv3vP",
-"onsale": null,
-"presale": null,
-"price": null,
-"status": null,
-"firstSeen": "baseline",
-"note": ""
-},
 {
 "id": "Z7r9jZ1AAvI4A",
 "date": "2026-12-19",
@@ -41,6 +22,25 @@
 "note": ""
 },
 {
+"id": "Z7r9jZ1AAkd4t",
+"date": "2027-02-26",
+"time": "21:30",
+"event": "Cimafunk",
+"headliner": "Cimafunk",
+"support": [],
+"venue": "Blue Note Los Angeles",
+"venueCity": "Los Angeles, CA",
+"city": "la",
+"subgenre": null,
+"tickets": "https://www.ticketmaster.com/event/Z7r9jZ1AAkd4t",
+"onsale": null,
+"presale": null,
+"price": null,
+"status": null,
+"firstSeen": "2026-12-19T13:16:18Z",
+"note": ""
+},
+{
 "id": "0A006556A685B207",
 "date": "2027-04-17",
 "time": "20:00",
@@ -51,7 +51,7 @@
 "venueCity": "Inglewood, CA",
 "city": "la",
 "subgenre": null,
-"tickets": "https://www.ticketmaster.com/jesse-joy-el-amor-de-mexico-inglewood-california-04-17-2027/event/0A006556A685B207",
+"tickets": "https://www.ticketmaster.com/joy-el-amor-de-mexico-inglewood-california-04-17-2027/event/0A006556A685B207",
 "onsale": "2026-10-30T17:00:00Z",
 "presale": "2026-10-27T17:00:00Z",
 "price": null,

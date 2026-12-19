@@ -1,6 +1,6 @@
 {
  "title": "THE·TEAM Latin roster and pursuits: shows in New York, Los Angeles and Miami",
- "updated": "2026-12-18T13:25:56Z",
+ "updated": "2026-12-19T13:15:35Z",
  "about": "Roster artists are signed to THE·TEAM. Pursuits are artists THE·TEAM is pursuing and does NOT represent; always label them as pursuits, never as clients. Dates come from the Ticketmaster Discovery API (every date per artist) and, for NYC and LA, THE·TEAM's client sheet. Shows sold only through AXS, DICE, Eventbrite or a venue's own site may be missing. 'new' means first seen in the last 7 days; firstSeen 'baseline' means it was already on sale when tracking began.",
  "page": "https://brendanbaehr-lab.github.io/latin-shows/latin/",
  "cities": {
@@ -60,20 +60,6 @@
    "artist": "BOLO",
    "group": "roster",
    "city": "Los Angeles",
-   "date": "2026-12-18",
-   "time": "21:00",
-   "venue": "The Fox Theater-Pomona",
-   "venueCity": "Pomona, CA",
-   "event": "BOLO - ages 18+",
-   "tickets": "https://www.ticketmaster.com/event/Z7r9jZ1AAv3vP",
-   "new": false,
-   "firstSeen": "baseline",
-   "source": "Ticketmaster"
-  },
-  {
-   "artist": "BOLO",
-   "group": "roster",
-   "city": "Los Angeles",
    "date": "2026-12-19",
    "time": "21:00",
    "venue": "The Fox Theater-Pomona",
@@ -85,6 +71,19 @@
    "source": "Ticketmaster"
   },
   {
+   "artist": "Cimafunk",
+   "group": "roster",
+   "city": "Los Angeles",
+   "date": "2027-02-26",
+   "time": "21:30",
+   "venue": "Blue Note Los Angeles",
+   "venueCity": "Los Angeles, CA",
+   "tickets": "https://www.ticketmaster.com/event/Z7r9jZ1AAkd4t",
+   "new": true,
+   "firstSeen": "2026-12-19T13:15:35Z",
+   "source": "Ticketmaster"
+  },
+  {
    "artist": "Jesse & Joy",
    "group": "roster",
    "city": "Los Angeles",
@@ -92,8 +91,8 @@
    "time": "20:00",
    "venue": "YouTube Theater",
    "venueCity": "Inglewood, CA",
-   "event": "Jesse & Joy - El Amor De Mexico",
-   "tickets": "https://www.ticketmaster.com/jesse-joy-el-amor-de-mexico-inglewood-california-04-17-2027/event/0A006556A685B207",
+   "event": "&Joy - EL AMOR DE MEXICO",
+   "tickets": "https://www.ticketmaster.com/joy-el-amor-de-mexico-inglewood-california-04-17-2027/event/0A006556A685B207",
    "presale": "2026-10-27T17:00:00Z",
    "onsale": "2026-10-30T17:00:00Z",
    "new": false,

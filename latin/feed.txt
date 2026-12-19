@@ -1,8 +1,8 @@
 THE·TEAM Latin roster and pursuits: shows in New York, Los Angeles and Miami
-Updated 2026-12-18T13:25:56Z UTC. Roster artists are signed to THE·TEAM. Pursuits are artists THE·TEAM is pursuing and does NOT represent; always label them as pursuits, never as clients. Dates come from the Ticketmaster Discovery API (every date per artist) and, for NYC and LA, THE·TEAM's client sheet. Shows sold only through AXS, DICE, Eventbrite or a venue's own site may be missing. 'new' means first seen in the last 7 days; firstSeen 'baseline' means it was already on sale when tracking began.
+Updated 2026-12-19T13:15:35Z UTC. Roster artists are signed to THE·TEAM. Pursuits are artists THE·TEAM is pursuing and does NOT represent; always label them as pursuits, never as clients. Dates come from the Ticketmaster Discovery API (every date per artist) and, for NYC and LA, THE·TEAM's client sheet. Shows sold only through AXS, DICE, Eventbrite or a venue's own site may be missing. 'new' means first seen in the last 7 days; firstSeen 'baseline' means it was already on sale when tracking began.
 
-NEW IN THE LAST 7 DAYS (0)
-- none
+NEW IN THE LAST 7 DAYS (1)
+- Cimafunk | Fri Feb 26, 2027 | Blue Note Los Angeles, Los Angeles | NEW | https://www.ticketmaster.com/event/Z7r9jZ1AAkd4t
 
 ROSTER
   NEW YORK (6)
@@ -13,9 +13,9 @@ ROSTER
   - Sun May 30, 2027 7pm | Jesse & Joy | United Palace (New York, NY) | Presale Thu Dec 24 | https://www.ticketmaster.com/jesse-joy-el-amor-de-mexico-new-york-new-york-05-30-2027/event/00006563DE08CD7C
   - Fri Jun 4, 2027 8pm | Jesse & Joy | Ritz Theatre (Elizabeth, NJ) | Presale Thu Dec 24 | https://www.ticketmaster.com/jesse-joy-el-amor-de-mexico-elizabeth-new-jersey-06-04-2027/event/00006563E0BFD12F
   LOS ANGELES (3)
-  - Fri Dec 18 9pm | BOLO | The Fox Theater-Pomona (Pomona, CA) | https://www.ticketmaster.com/event/Z7r9jZ1AAv3vP
   - Sat Dec 19 9pm | BOLO | The Fox Theater-Pomona (Pomona, CA) | https://www.ticketmaster.com/event/Z7r9jZ1AAvI4A
-  - Sat Apr 17, 2027 8pm | Jesse & Joy | YouTube Theater (Inglewood, CA) | https://www.ticketmaster.com/jesse-joy-el-amor-de-mexico-inglewood-california-04-17-2027/event/0A006556A685B207
+  - Fri Feb 26, 2027 9:30pm | Cimafunk | Blue Note Los Angeles (Los Angeles, CA) | NEW | https://www.ticketmaster.com/event/Z7r9jZ1AAkd4t
+  - Sat Apr 17, 2027 8pm | Jesse & Joy | YouTube Theater (Inglewood, CA) | https://www.ticketmaster.com/joy-el-amor-de-mexico-inglewood-california-04-17-2027/event/0A006556A685B207
   MIAMI (1)
   - Fri May 14, 2027 8pm | Jesse & Joy | James L Knight Center (Miami, FL) | https://www.ticketmaster.com/joy-miami-florida-05-14-2027/event/0D00655FDF38A0A0
 
@@ -27,6 +27,6 @@ PURSUITS (not signed; tracked only)
   MIAMI (0)
   - none
 
-ROSTER WITH NOTHING IN NY, LA OR MIAMI: Alex Sensation, Anuel AA, BLESSD, CA7RIEL & Paco Amoroso, Caleb Calloway, Chuwi, Cimafunk, Corina Smith, De La Ghetto, Dillom, El Bogueto, El Gran Combo, Elsa y Elmar, Elvis Crespo, Francisca Valenzuela, Guitarricadelafuente, Ivy Queen, Kali Uchis, Lunay, Macario Martinez, Maria Becerra, Monsieur Perine, Myke Towers, Ovy on the Drums, Pedro Mizutani, Prince Royce, Rafa Pabón, Reik, Røz, Rubén Blades, Snow Tha Product, Victor Mendivil, Villano Antillano, Yandel, yovngchimi
+ROSTER WITH NOTHING IN NY, LA OR MIAMI: Alex Sensation, Anuel AA, BLESSD, CA7RIEL & Paco Amoroso, Caleb Calloway, Chuwi, Corina Smith, De La Ghetto, Dillom, El Bogueto, El Gran Combo, Elsa y Elmar, Elvis Crespo, Francisca Valenzuela, Guitarricadelafuente, Ivy Queen, Kali Uchis, Lunay, Macario Martinez, Maria Becerra, Monsieur Perine, Myke Towers, Ovy on the Drums, Pedro Mizutani, Prince Royce, Rafa Pabón, Reik, Røz, Rubén Blades, Snow Tha Product, Victor Mendivil, Villano Antillano, Yandel, yovngchimi
 PURSUITS WITH NOTHING IN NY, LA OR MIAMI: none
 NOT FOUND ON TICKETMASTER (pin the right id): Caleb Calloway, Pedro Mizutani
