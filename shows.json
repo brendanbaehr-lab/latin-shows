@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-24T13:31:14Z",
+"updated": "2026-12-25T18:55:42Z",
 "source": "Ticketmaster Discovery API, genre Latin",
 "shows": [
 {
@@ -152,7 +152,7 @@
 "price": null,
 "status": null,
 "firstSeen": "baseline",
-"note": "Presale Thu Dec 24"
+"note": ""
 },
 {
 "id": "00006563E0BFD12F",
@@ -171,7 +171,7 @@
 "price": null,
 "status": null,
 "firstSeen": "baseline",
-"note": "Presale Thu Dec 24"
+"note": ""
 }
 ]
 }
