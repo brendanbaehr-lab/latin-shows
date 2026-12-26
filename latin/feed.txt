@@ -1,8 +1,8 @@
 THE·TEAM Latin roster and pursuits: shows in New York, Los Angeles and Miami
-Updated 2026-12-25T18:54:53Z UTC. Roster artists are signed to THE·TEAM. Pursuits are artists THE·TEAM is pursuing and does NOT represent; always label them as pursuits, never as clients. Dates come from the Ticketmaster Discovery API (every date per artist) and, for NYC and LA, THE·TEAM's client sheet. Shows sold only through AXS, DICE, Eventbrite or a venue's own site may be missing. 'new' means first seen in the last 7 days; firstSeen 'baseline' means it was already on sale when tracking began.
+Updated 2026-12-26T17:47:56Z UTC. Roster artists are signed to THE·TEAM. Pursuits are artists THE·TEAM is pursuing and does NOT represent; always label them as pursuits, never as clients. Dates come from the Ticketmaster Discovery API (every date per artist) and, for NYC and LA, THE·TEAM's client sheet. Shows sold only through AXS, DICE, Eventbrite or a venue's own site may be missing. 'new' means first seen in the last 7 days; firstSeen 'baseline' means it was already on sale when tracking began.
 
-NEW IN THE LAST 7 DAYS (1)
-- Cimafunk | Fri Feb 26, 2027 | Blue Note Los Angeles, Los Angeles | NEW | https://www.ticketmaster.com/event/Z7r9jZ1AAkd4t
+NEW IN THE LAST 7 DAYS (0)
+- none
 
 ROSTER
   NEW YORK (6)
@@ -13,7 +13,7 @@ ROSTER
   - Sun May 30, 2027 7pm | Jesse & Joy | United Palace (New York, NY) | https://www.ticketmaster.com/jesse-joy-el-amor-de-mexico-new-york-new-york-05-30-2027/event/00006563DE08CD7C
   - Fri Jun 4, 2027 8pm | Jesse & Joy | Ritz Theatre (Elizabeth, NJ) | https://www.ticketmaster.com/jesse-joy-el-amor-de-mexico-elizabeth-new-jersey-06-04-2027/event/00006563E0BFD12F
   LOS ANGELES (2)
-  - Fri Feb 26, 2027 9:30pm | Cimafunk | Blue Note Los Angeles (Los Angeles, CA) | NEW | https://www.ticketmaster.com/event/Z7r9jZ1AAkd4t
+  - Fri Feb 26, 2027 9:30pm | Cimafunk | Blue Note Los Angeles (Los Angeles, CA) | https://www.ticketmaster.com/event/Z7r9jZ1AAkd4t
   - Sat Apr 17, 2027 8pm | Jesse & Joy | YouTube Theater (Inglewood, CA) | https://www.ticketmaster.com/joy-el-amor-de-mexico-inglewood-california-04-17-2027/event/0A006556A685B207
   MIAMI (1)
   - Fri May 14, 2027 8pm | Jesse & Joy | James L Knight Center (Miami, FL) | https://www.ticketmaster.com/joy-miami-florida-05-14-2027/event/0D00655FDF38A0A0
