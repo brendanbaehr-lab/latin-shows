@@ -1,6 +1,6 @@
 {
  "title": "THE·TEAM Latin roster and pursuits: shows in New York, Los Angeles and Miami",
- "updated": "2026-12-31T20:03:41Z",
+ "updated": "2027-01-01T20:14:56Z",
  "about": "Roster artists are signed to THE·TEAM. Pursuits are artists THE·TEAM is pursuing and does NOT represent; always label them as pursuits, never as clients. Dates come from the Ticketmaster Discovery API (every date per artist) and, for NYC and LA, THE·TEAM's client sheet. Shows sold only through AXS, DICE, Eventbrite or a venue's own site may be missing. 'new' means first seen in the last 7 days; firstSeen 'baseline' means it was already on sale when tracking began.",
  "page": "https://brendanbaehr-lab.github.io/latin-shows/latin/",
  "cities": {
@@ -250,12 +250,6 @@
     "2027-02-19 Ciudad de México, CDMX"
    ]
   },
-  "Kali Uchis": {
-   "count": 1,
-   "next": [
-    "2026-12-31 San Francisco, CA"
-   ]
-  },
   "NSQK": {
    "count": 11,
    "next": [
@@ -277,12 +271,6 @@
    "next": [
     "2027-03-25 Ciudad de México, CDMX",
     "2027-03-26 Ciudad de México, CDMX"
-   ]
-  },
-  "Snow Tha Product": {
-   "count": 1,
-   "next": [
-    "2026-12-31 San Francisco, CA"
    ]
   },
   "Victor Mendivil": {
